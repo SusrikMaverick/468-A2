@@ -1,0 +1,16 @@
+Chain PREROUTING (policy ACCEPT 805K packets, 44M bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+   67  4020 DNAT       6    --  enp0s3 *       0.0.0.0/0            192.168.0.100        tcp dpt:80 to:10.0.0.10:80
+   59  3540 DNAT       6    --  enp0s3 *       0.0.0.0/0            192.168.0.100        tcp dpt:22 to:10.0.0.10:22
+   11   660 DNAT       6    --  enp0s3 *       0.0.0.0/0            192.168.0.100        tcp dpt:21 to:10.0.0.10:21
+  214 12840 DNAT       6    --  enp0s3 *       0.0.0.0/0            192.168.0.100        tcp dpts:30000:30099 to:10.0.0.10:30000-30099
+
+Chain INPUT (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+
+Chain POSTROUTING (policy ACCEPT 657 packets, 45055 bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+    5   420 MASQUERADE  0    --  *      enp0s9  10.0.0.10            0.0.0.0/0           
